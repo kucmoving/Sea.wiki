@@ -33,8 +33,8 @@ Transactinal Model
 - perational database(e.g. healthcare)
 
 Relationship(example)
-One to many: customer to invoices
-Many to many: student to classes
-One to one: : manager to store
+- One to many: customer to invoices
+- Many to many: student to classes
+- One to one: : manager to store
 
 
